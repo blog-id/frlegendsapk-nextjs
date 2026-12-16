@@ -13,6 +13,8 @@ const guideLinks = [
   { href: "/fr-legends-best-drift-settings-tuning-guide/", title: "Understand drift tuning", description: "Learn what power, grip, balance and suspension changes do, then adjust one setting at a time.", tag: "Tuning" },
   { href: "/how-to-build-the-perfect-drift-car/", title: "Plan a balanced drift build", description: "Choose a chassis, set a sensible upgrade order and build around predictable handling rather than power alone.", tag: "Car setup" },
   { href: "/fr-legends-battle-mode-guide/", title: "Improve in Battle Mode", description: "Understand lead and chase responsibilities, consistency, proximity and clean lines.", tag: "Game mode" },
+  { href: "/fr-legends-custom-maps-guide/", title: "Discover community custom maps", description: "Browse the Custom Tracks library, preview courses and save your favourites for supported sessions.", tag: "Custom maps" },
+  { href: "/fr-legends-multiplayer-with-friends/", title: "Play online with friends", description: "Learn the room workflow, share private-room details and prepare a custom-map session together.", tag: "Multiplayer" },
 ];
 
 export default function HomePage() {
