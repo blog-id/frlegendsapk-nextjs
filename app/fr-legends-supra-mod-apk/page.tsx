@@ -44,8 +44,8 @@ export default function FrLegendsSupraModApkPage() {
               coins spent.
             </p>
             <ProseImage
-              src="/assets/images/fr-legends-car-tuning-upgrade-screen.jpg"
-              alt="FR Legends car tuning and upgrade screen"
+              src="/assets/images/fr-legends-drift-car-tuning-settings-screen.jpg"
+              alt="FR Legends tuning screen showing car performance and upgrade settings"
               width={1200}
               height={675}
             />

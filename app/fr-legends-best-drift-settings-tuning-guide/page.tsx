@@ -10,8 +10,8 @@ export default function FrLegendsBestDriftSettingsTuningGuidePage() {
   return (
     <ArticlePage slug="fr-legends-best-drift-settings-tuning-guide">
       <ProseImage
-        src="/assets/images/fr-legends-car-tuning-upgrade-screen.jpg"
-        alt="FR Legends car tuning and upgrade screen with drift setup options"
+        src="/assets/images/fr-legends-drift-car-tuning-settings-screen.jpg"
+        alt="FR Legends tuning screen showing car performance and upgrade settings with drift setup options"
         width={1200}
         height={675}
         priority
@@ -129,8 +129,8 @@ export default function FrLegendsBestDriftSettingsTuningGuidePage() {
       </p>
 
       <ProseImage
-        src="/assets/images/fr-legends-upgrade-shop-tuning.jpg"
-        alt="FR Legends upgrade shop where you spend coins on performance parts"
+        src="/assets/images/fr-legends-car-performance-upgrade-shop.jpg"
+        alt="FR Legends performance upgrade shop displaying available car parts"
         width={1200}
         height={675}
       />

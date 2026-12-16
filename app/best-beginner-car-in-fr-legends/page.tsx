@@ -10,8 +10,8 @@ export default function BestBeginnerCarInFrLegendsPage() {
   return (
     <ArticlePage slug="best-beginner-car-in-fr-legends">
       <ProseImage
-        src="/assets/images/fr-legends-mazda-miata.jpg"
-        alt="Mazda Miata rendered in the FR Legends garage, a great starter drift car"
+        src="/assets/images/fr-legends-mazda-mx5-miata-car.jpg"
+        alt="Mazda MX-5 Miata displayed in the FR Legends garage"
         width={1200}
         height={675}
         priority
@@ -104,8 +104,8 @@ export default function BestBeginnerCarInFrLegendsPage() {
       </p>
 
       <ProseImage
-        src="/assets/images/fr-legends-nissan-silvia-s15.jpg"
-        alt="Nissan Silvia S15, the recommended first upgrade from a starter car"
+        src="/assets/images/fr-legends-nissan-silvia-s15-drift-car.jpg"
+        alt="Nissan Silvia S15 displayed in the FR Legends garage"
         width={1200}
         height={675}
       />

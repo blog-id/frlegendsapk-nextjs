@@ -10,8 +10,8 @@ export default function BestAnimeJdmLiveryCodesPage() {
   return (
     <ArticlePage slug="best-anime-jdm-livery-codes">
       <ProseImage
-        src="/assets/images/fr-legends-livery-editor-custom-designs.jpg"
-        alt="FR Legends livery editor with anime and JDM style designs"
+        src="/assets/images/fr-legends-custom-car-livery-editor-design.jpg"
+        alt="FR Legends livery editor displaying anime and JDM-inspired car designs"
         width={1200}
         height={675}
         priority
@@ -98,8 +98,8 @@ export default function BestAnimeJdmLiveryCodesPage() {
         
       </ul>
       <ProseImage
-        src="/assets/images/fr-legends-mazda-rx7-fd3s.jpg"
-        alt="Mazda RX-7 FD3S rendered in FR Legends, popular for JDM liveries"
+        src="/assets/images/fr-legends-mazda-rx7-fd3s-jdm-car.jpg"
+        alt="Mazda RX-7 FD3S displayed in the FR Legends garage"
         width={1200}
         height={675}
       />

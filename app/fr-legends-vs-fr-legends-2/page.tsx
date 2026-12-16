@@ -10,8 +10,8 @@ export default function FrLegendsVsFrLegends2Page() {
   return (
     <ArticlePage slug="fr-legends-vs-fr-legends-2">
       <ProseImage
-        src="/assets/images/fr-legends-drift-racing-gameplay.jpg"
-        alt="FR Legends drift racing gameplay, the original game"
+        src="/assets/images/fr-legends-drift-racing-track-gameplay.jpg"
+        alt="FR Legends original game showing a car drifting around a circuit"
         width={1200}
         height={675}
         priority
@@ -206,8 +206,8 @@ export default function FrLegendsVsFrLegends2Page() {
         free storage.
       </p>
       <ProseImage
-        src="/assets/images/fr-legends-pc-emulator-drift-gameplay.jpg"
-        alt="FR Legends running on a PC emulator, comparing platforms"
+        src="/assets/images/fr-legends-pc-emulator-gameplay-screen.jpg"
+        alt="FR Legends gameplay running on a PC through an Android emulator"
         width={1200}
         height={675}
       />

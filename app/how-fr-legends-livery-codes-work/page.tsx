@@ -10,8 +10,8 @@ export default function HowFrLegendsLiveryCodesWorkPage() {
   return (
     <ArticlePage slug="how-fr-legends-livery-codes-work">
       <ProseImage
-        src="/assets/images/fr-legends-livery-editor-custom-designs.jpg"
-        alt="FR Legends livery editor with custom car designs"
+        src="/assets/images/fr-legends-custom-car-livery-editor-design.jpg"
+        alt="FR Legends livery editor showing a custom car design"
         width={1200}
         height={675}
         priority
@@ -181,8 +181,8 @@ export default function HowFrLegendsLiveryCodesWorkPage() {
       
 
       <ProseImage
-        src="/assets/images/fr-legends-car-selection-menu.jpg"
-        alt="FR Legends car selection menu showing cars with custom liveries"
+        src="/assets/images/fr-legends-car-selection-garage-screen.jpg"
+        alt="FR Legends car selection screen showing cars with custom paint designs"
         width={1200}
         height={675}
       />

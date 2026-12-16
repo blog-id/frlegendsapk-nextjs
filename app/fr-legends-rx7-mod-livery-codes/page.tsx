@@ -50,8 +50,8 @@ export default function FrLegendsRx7ModLiveryCodesPage() {
               your garage before you finish the Tutorial.
             </p>
             <ProseImage
-              src="/assets/images/fr-legends-mazda-rx7-fd3s.jpg"
-              alt="Mazda RX-7 FD3S in the FR Legends garage"
+              src="/assets/images/fr-legends-mazda-rx7-fd3s-jdm-car.jpg"
+              alt="Mazda RX-7 FD3S displayed in the FR Legends garage"
               width={800}
               height={800}
             />

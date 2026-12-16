@@ -26,7 +26,7 @@ export default function FrLegendsCarsListPage() {
           <div className="prose" style={{ maxWidth: "100%" }}>
             
             <ProseImage
-              src="/assets/images/fr-legends-nissan-silvia-s15.jpg"
+              src="/assets/images/fr-legends-nissan-silvia-s15-drift-car.jpg"
               alt="Nissan Silvia S15 in the FR Legends garage"
               width={800}
               height={800}

@@ -72,8 +72,8 @@ export default function FrLegendsModApkForPcPage() {
             </div>
             <div>
               <ProseImage
-                src="/assets/images/fr-legends-pc-emulator-drift-gameplay.jpg"
-                alt="FR Legends drift gameplay on a Windows PC through an Android emulator"
+                src="/assets/images/fr-legends-pc-emulator-gameplay-screen.jpg"
+                alt="FR Legends running on a Windows PC through an Android emulator"
                 width={1200}
                 height={675}
               />

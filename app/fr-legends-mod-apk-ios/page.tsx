@@ -109,8 +109,8 @@ export default function FrLegendsModApkIosPage() {
             </div>
             <div>
               <ProseImage
-                src="/assets/images/fr-legends-iphone-drift-gameplay.jpg"
-                alt="FR Legends drift gameplay on an iPhone, official App Store screenshot"
+                src="/assets/images/fr-legends-mobile-drift-gameplay-screen.jpg"
+                alt="FR Legends drifting gameplay displayed on an iPhone screen"
                 width={1200}
                 height={675}
               />

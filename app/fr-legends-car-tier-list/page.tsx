@@ -10,8 +10,8 @@ export default function FrLegendsCarTierListPage() {
   return (
     <ArticlePage slug="fr-legends-car-tier-list">
       <ProseImage
-        src="/assets/images/fr-legends-car-selection-menu.jpg"
-        alt="FR Legends garage car selection menu with all cars available"
+        src="/assets/images/fr-legends-car-selection-garage-screen.jpg"
+        alt="FR Legends garage screen showing the cars available to select"
         width={1200}
         height={675}
         priority
@@ -174,8 +174,8 @@ export default function FrLegendsCarTierListPage() {
         ranks the order in which you should buy parts.
       </p>
       <ProseImage
-        src="/assets/images/fr-legends-car-shop-dealership.jpg"
-        alt="FR Legends car shop dealership where new cars are unlocked"
+        src="/assets/images/fr-legends-in-game-car-shop-screen.jpg"
+        alt="FR Legends in-game car shop showing vehicles available to unlock"
         width={1200}
         height={675}
       />

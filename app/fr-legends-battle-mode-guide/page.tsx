@@ -10,8 +10,8 @@ export default function FrLegendsBattleModeGuidePage() {
   return (
     <ArticlePage slug="fr-legends-battle-mode-guide">
       <ProseImage
-        src="/assets/images/fr-legends-drift-gameplay-scene.jpg"
-        alt="FR Legends drift gameplay scene from a battle mode round"
+        src="/assets/images/fr-legends-drift-track-gameplay-scene.jpg"
+        alt="FR Legends drift car sliding through a track corner during gameplay"
         width={1200}
         height={675}
         priority
@@ -61,8 +61,8 @@ export default function FrLegendsBattleModeGuidePage() {
       </p>
 
       <ProseImage
-        src="/assets/images/fr-legends-touge-track-drift-gameplay.jpg"
-        alt="Touge track drift in FR Legends where battle rounds happen"
+        src="/assets/images/fr-legends-touge-mountain-road-drift-track.jpg"
+        alt="FR Legends drift car on a winding touge road used for track practice"
         width={1200}
         height={675}
       />

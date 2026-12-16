@@ -10,7 +10,7 @@ export default function FrLegendsMultiplayerWithFriendsPage() {
   return (
     <ArticlePage slug="fr-legends-multiplayer-with-friends">
       <ProseImage
-        src="/assets/images/fr-legends-iphone-drift-gameplay.jpg"
+        src="/assets/images/fr-legends-mobile-drift-gameplay-screen.jpg"
         alt="FR Legends drifting gameplay on a mobile device"
         width={1200}
         height={675}

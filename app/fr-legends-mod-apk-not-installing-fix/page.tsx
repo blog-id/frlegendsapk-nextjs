@@ -10,8 +10,8 @@ export default function FrLegendsModApkNotInstallingFixPage() {
   return (
     <ArticlePage slug="fr-legends-mod-apk-not-installing-fix">
       <ProseImage
-        src="/assets/images/fr-legends-iphone-drift-gameplay.jpg"
-        alt="FR Legends gameplay on a phone screen after a successful install"
+        src="/assets/images/fr-legends-mobile-drift-gameplay-screen.jpg"
+        alt="FR Legends gameplay displayed on a mobile phone"
         width={1200}
         height={675}
         priority
@@ -193,8 +193,8 @@ export default function FrLegendsModApkNotInstallingFixPage() {
         </li>
       </ol>
       <ProseImage
-        src="/assets/images/fr-legends-car-shop-dealership.jpg"
-        alt="FR Legends car shop dealership viewable after installing the game"
+        src="/assets/images/fr-legends-in-game-car-shop-screen.jpg"
+        alt="FR Legends in-game car shop showing available vehicles"
         width={1200}
         height={675}
       />

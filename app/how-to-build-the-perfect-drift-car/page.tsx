@@ -11,7 +11,7 @@ export default function HowToBuildThePerfectDriftCarPage() {
     <ArticlePage
       slug="how-to-build-the-perfect-drift-car"
       headerImage={{
-        src: "/assets/images/fr-legends-car-selection-menu.jpg",
+        src: "/assets/images/fr-legends-car-selection-garage-screen.jpg",
         alt: "FR Legends car selection menu showing the garage full of drift cars",
         width: 1200,
         height: 675,
@@ -125,7 +125,7 @@ export default function HowToBuildThePerfectDriftCarPage() {
       </p>
 
       <ProseImage
-        src="/assets/images/fr-legends-nissan-silvia-s15.jpg"
+        src="/assets/images/fr-legends-nissan-silvia-s15-drift-car.jpg"
         alt="Nissan Silvia S15 rendered in the FR Legends garage"
         width={1200}
         height={675}

@@ -3,7 +3,7 @@ export const SITE_URL = "https://frlegendmodapk.com";
 export const SITE_DESCRIPTION =
   "Independent FR Legends fan guides covering drifting technique, car tuning, cars, tracks, controller setup and livery design. Official game-store links only.";
 export const LOGO = `${SITE_URL}/assets/icons/fr-legends-logo.png`;
-export const OG_IMAGE = `${SITE_URL}/assets/images/og-image.jpg`;
+export const OG_IMAGE = `${SITE_URL}/assets/images/fr-legends-fan-guides-social-preview.jpg`;
 export const SOCIAL = {
   tiktok: "https://www.tiktok.com/@frlegends467",
   youtube: "https://www.youtube.com/@frlegends467",

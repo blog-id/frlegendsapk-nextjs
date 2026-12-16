@@ -10,7 +10,7 @@ export default function FrLegendsCustomMapsNotWorkingPage() {
   return (
     <ArticlePage slug="fr-legends-custom-maps-not-working">
       <ProseImage
-        src="/assets/images/fr-legends-drift-gameplay-scene.jpg"
+        src="/assets/images/fr-legends-drift-track-gameplay-scene.jpg"
         alt="FR Legends custom track driving scene"
         width={1200}
         height={675}

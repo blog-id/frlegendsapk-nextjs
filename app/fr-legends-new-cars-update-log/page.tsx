@@ -10,8 +10,8 @@ export default function FrLegendsNewCarsUpdateLogPage() {
   return (
     <ArticlePage slug="fr-legends-new-cars-update-log">
       <ProseImage
-        src="/assets/images/fr-legends-car-shop-dealership.jpg"
-        alt="FR Legends car shop dealership where new cars are added in updates"
+        src="/assets/images/fr-legends-in-game-car-shop-screen.jpg"
+        alt="FR Legends in-game car shop showing available vehicles"
         width={1200}
         height={675}
         priority
@@ -108,8 +108,8 @@ export default function FrLegendsNewCarsUpdateLogPage() {
 
       <h2>FR Legends Update Log History</h2>
       <ProseImage
-        src="/assets/images/fr-legends-car-selection-menu.jpg"
-        alt="FR Legends garage selection menu after an update"
+        src="/assets/images/fr-legends-car-selection-garage-screen.jpg"
+        alt="FR Legends garage screen displaying selectable cars"
         width={1200}
         height={675}
       />

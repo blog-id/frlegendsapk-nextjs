@@ -49,8 +49,8 @@ export default function FrLegendsBmwDriftModsPage() {
               to build.
             </p>
             <ProseImage
-              src="/assets/images/fr-legends-bmw-e30.jpg"
-              alt="BMW E30 in the FR Legends garage"
+              src="/assets/images/fr-legends-bmw-e30-drift-car.jpg"
+              alt="BMW E30 drift car displayed in the FR Legends garage"
               width={800}
               height={800}
             />

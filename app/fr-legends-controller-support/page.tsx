@@ -10,8 +10,8 @@ export default function FrLegendsControllerSupportPage() {
   return (
     <ArticlePage slug="fr-legends-controller-support">
       <ProseImage
-        src="/assets/images/fr-legends-pc-emulator-drift-gameplay.jpg"
-        alt="FR Legends drift gameplay on a PC emulator with controller support"
+        src="/assets/images/fr-legends-pc-emulator-gameplay-screen.jpg"
+        alt="FR Legends running on a PC through an Android emulator"
         width={1200}
         height={675}
         priority
@@ -158,8 +158,8 @@ export default function FrLegendsControllerSupportPage() {
       
 
       <ProseImage
-        src="/assets/images/fr-legends-iphone-drift-gameplay.jpg"
-        alt="FR Legends gameplay on a phone with touch controls"
+        src="/assets/images/fr-legends-mobile-drift-gameplay-screen.jpg"
+        alt="FR Legends drift gameplay displayed on a mobile phone"
         width={1200}
         height={675}
       />

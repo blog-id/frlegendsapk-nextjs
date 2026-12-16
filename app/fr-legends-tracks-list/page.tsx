@@ -10,8 +10,8 @@ export default function FrLegendsTracksListPage() {
   return (
     <ArticlePage slug="fr-legends-tracks-list">
       <ProseImage
-        src="/assets/images/fr-legends-touge-track-drift-gameplay.jpg"
-        alt="FR Legends touge track drift gameplay on a mountain road"
+        src="/assets/images/fr-legends-touge-mountain-road-drift-track.jpg"
+        alt="FR Legends drift car driving on a winding mountain touge road"
         width={1200}
         height={675}
         priority
