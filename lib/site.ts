@@ -15,6 +15,7 @@ export const NAV_LINKS = [
   { href: "/", label: "Home", cta: false },
   { href: "/how-to-drift-in-fr-legends/", label: "Drifting", cta: false },
   { href: "/fr-legends-best-drift-settings-tuning-guide/", label: "Tuning", cta: false },
+  { href: "/fr-legends-custom-maps-guide/", label: "Custom Maps", cta: false },
   { href: "/fr-legends-cars-list/", label: "Cars", cta: false },
   { href: "/fr-legends-livery-codes/", label: "Livery Codes", cta: false },
   { href: "/blog/", label: "Guides", cta: false },
@@ -26,6 +27,11 @@ export const OFFICIAL_LINKS = [
   { href: OFFICIAL_DEVELOPER_URL, label: "Twin Turbo Games · Developer site" },
 ];
 export const FOOTER_GUIDES = [
+  { href: "/fr-legends-custom-maps-guide/", label: "Custom Maps Guide" },
+  { href: "/fr-legends-custom-maps-not-working/", label: "Custom Maps Troubleshooting" },
+  { href: "/fr-legends-multiplayer-with-friends/", label: "Multiplayer With Friends" },
+  { href: "/how-to-earn-cash-and-gold-in-fr-legends/", label: "Cash and Gold Guide" },
+  { href: "/fr-legends-game-modes-explained/", label: "Game Modes Explained" },
   { href: "/how-to-drift-in-fr-legends/", label: "How to Drift" },
   { href: "/fr-legends-best-drift-settings-tuning-guide/", label: "Tuning Guide" },
   { href: "/how-to-build-the-perfect-drift-car/", label: "Build a Drift Car" },
@@ -54,6 +60,11 @@ export function cleanUrl(href: string): string {
   return href;
 }
 export const BLOG_POST_SLUGS = [
+  "fr-legends-custom-maps-guide",
+  "fr-legends-custom-maps-not-working",
+  "fr-legends-multiplayer-with-friends",
+  "how-to-earn-cash-and-gold-in-fr-legends",
+  "fr-legends-game-modes-explained",
   "how-to-drift-in-fr-legends",
   "fr-legends-best-drift-settings-tuning-guide",
   "how-to-build-the-perfect-drift-car",
