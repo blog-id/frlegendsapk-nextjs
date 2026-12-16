@@ -27,7 +27,7 @@ export const ARTICLES: Record<string, Article> = {
     datePublished: "2026-12-16",
     dateModified: "2026-12-16",
     articleSection: "Custom Maps",
-    metaHtml: "<span class=\\"tag\\">Custom Maps</span>\\n          <span>Published December 16, 2026</span>",
+    metaHtml: '<span class="tag">Custom Maps</span>\n          <span>Published December 16, 2026</span>',
     accordionItems: [],
     articleJsonLd: {
       "@context": "https://schema.org",
@@ -68,7 +68,7 @@ export const ARTICLES: Record<string, Article> = {
     datePublished: "2026-12-16",
     dateModified: "2026-12-16",
     articleSection: "Troubleshooting",
-    metaHtml: "<span class=\\"tag\\">Troubleshooting</span>\\n          <span>Published December 16, 2026</span>",
+    metaHtml: '<span class="tag">Troubleshooting</span>\n          <span>Published December 16, 2026</span>',
     accordionItems: [],
     articleJsonLd: {
       "@context": "https://schema.org",
@@ -109,7 +109,7 @@ export const ARTICLES: Record<string, Article> = {
     datePublished: "2026-12-16",
     dateModified: "2026-12-16",
     articleSection: "Multiplayer",
-    metaHtml: "<span class=\\"tag\\">Multiplayer</span>\\n          <span>Published December 16, 2026</span>",
+    metaHtml: '<span class="tag">Multiplayer</span>\n          <span>Published December 16, 2026</span>',
     accordionItems: [],
     articleJsonLd: {
       "@context": "https://schema.org",
@@ -150,7 +150,7 @@ export const ARTICLES: Record<string, Article> = {
     datePublished: "2026-12-16",
     dateModified: "2026-12-16",
     articleSection: "Progression",
-    metaHtml: "<span class=\\"tag\\">Progression</span>\\n          <span>Published December 16, 2026</span>",
+    metaHtml: '<span class="tag">Progression</span>\n          <span>Published December 16, 2026</span>',
     accordionItems: [],
     articleJsonLd: {
       "@context": "https://schema.org",
@@ -191,7 +191,7 @@ export const ARTICLES: Record<string, Article> = {
     datePublished: "2026-12-16",
     dateModified: "2026-12-16",
     articleSection: "Game Modes",
-    metaHtml: "<span class=\\"tag\\">Game Modes</span>\\n          <span>Published December 16, 2026</span>",
+    metaHtml: '<span class="tag">Game Modes</span>\n          <span>Published December 16, 2026</span>',
     accordionItems: [],
     articleJsonLd: {
       "@context": "https://schema.org",
