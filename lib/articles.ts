@@ -19,6 +19,211 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-custom-maps-guide": {
+    slug: "fr-legends-custom-maps-guide",
+    title: "How to Find, Save and Play Custom Maps in FR Legends",
+    description: "Learn how to browse FR Legends Custom Tracks, preview community maps, collect them in My Collection and select a saved map for a supported session.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-track-drift-gameplay.jpg",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    articleSection: "Custom Maps",
+    metaHtml: "<span class=\\"tag\\">Custom Maps</span>\\n          <span>Published December 16, 2026</span>",
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "How to Find, Save and Play Custom Maps in FR Legends",
+      description: "Learn how to browse FR Legends Custom Tracks, preview community maps, collect them in My Collection and select a saved map for a supported session.",
+      datePublished: "2026-12-16",
+      dateModified: "2026-12-16",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-track-drift-gameplay.jpg",
+      articleSection: "Custom Maps",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-custom-maps-guide/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "How to Find, Save and Play Custom Maps in FR Legends", item: "https://frlegendmodapk.com/fr-legends-custom-maps-guide/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
+  "fr-legends-custom-maps-not-working": {
+    slug: "fr-legends-custom-maps-not-working",
+    title: "FR Legends Custom Maps Not Working? Troubleshooting Guide",
+    description: "Fix common FR Legends custom-map problems, from missing collections and stuck previews to Practice selection and online loading issues.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-drift-gameplay-scene.jpg",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    articleSection: "Troubleshooting",
+    metaHtml: "<span class=\\"tag\\">Troubleshooting</span>\\n          <span>Published December 16, 2026</span>",
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "FR Legends Custom Maps Not Working? Troubleshooting Guide",
+      description: "Fix common FR Legends custom-map problems, from missing collections and stuck previews to Practice selection and online loading issues.",
+      datePublished: "2026-12-16",
+      dateModified: "2026-12-16",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-drift-gameplay-scene.jpg",
+      articleSection: "Troubleshooting",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-custom-maps-not-working/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "FR Legends Custom Maps Not Working? Troubleshooting Guide", item: "https://frlegendmodapk.com/fr-legends-custom-maps-not-working/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
+  "fr-legends-multiplayer-with-friends": {
+    slug: "fr-legends-multiplayer-with-friends",
+    title: "How to Play FR Legends Multiplayer With Friends",
+    description: "Learn how to join public rooms, create a private FR Legends session, share room details, use custom maps and troubleshoot connection problems.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-iphone-drift-gameplay.jpg",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    articleSection: "Multiplayer",
+    metaHtml: "<span class=\\"tag\\">Multiplayer</span>\\n          <span>Published December 16, 2026</span>",
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "How to Play FR Legends Multiplayer With Friends",
+      description: "Learn how to join public rooms, create a private FR Legends session, share room details, use custom maps and troubleshoot connection problems.",
+      datePublished: "2026-12-16",
+      dateModified: "2026-12-16",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-iphone-drift-gameplay.jpg",
+      articleSection: "Multiplayer",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-multiplayer-with-friends/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "How to Play FR Legends Multiplayer With Friends", item: "https://frlegendmodapk.com/fr-legends-multiplayer-with-friends/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
+  "how-to-earn-cash-and-gold-in-fr-legends": {
+    slug: "how-to-earn-cash-and-gold-in-fr-legends",
+    title: "How to Earn Cash and Gold in FR Legends",
+    description: "Understand the difference between cash and Gold in FR Legends, learn legitimate reward routes and build a practical progression and spending plan.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-car-shop-dealership.jpg",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    articleSection: "Progression",
+    metaHtml: "<span class=\\"tag\\">Progression</span>\\n          <span>Published December 16, 2026</span>",
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "How to Earn Cash and Gold in FR Legends",
+      description: "Understand the difference between cash and Gold in FR Legends, learn legitimate reward routes and build a practical progression and spending plan.",
+      datePublished: "2026-12-16",
+      dateModified: "2026-12-16",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-car-shop-dealership.jpg",
+      articleSection: "Progression",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/how-to-earn-cash-and-gold-in-fr-legends/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "How to Earn Cash and Gold in FR Legends", item: "https://frlegendmodapk.com/how-to-earn-cash-and-gold-in-fr-legends/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
+  "fr-legends-game-modes-explained": {
+    slug: "fr-legends-game-modes-explained",
+    title: "All FR Legends Game Modes Explained",
+    description: "A beginner-friendly guide to Tutorial, Practice, Solo Run, Battle, Touge Attack, Gymkhana, Multiplayer and the Custom Tracks browser.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-drift-racing-gameplay.jpg",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    articleSection: "Game Modes",
+    metaHtml: "<span class=\\"tag\\">Game Modes</span>\\n          <span>Published December 16, 2026</span>",
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "All FR Legends Game Modes Explained",
+      description: "A beginner-friendly guide to Tutorial, Practice, Solo Run, Battle, Touge Attack, Gymkhana, Multiplayer and the Custom Tracks browser.",
+      datePublished: "2026-12-16",
+      dateModified: "2026-12-16",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-drift-racing-gameplay.jpg",
+      articleSection: "Game Modes",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-game-modes-explained/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "All FR Legends Game Modes Explained", item: "https://frlegendmodapk.com/fr-legends-game-modes-explained/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "best-anime-jdm-livery-codes": {
     slug: "best-anime-jdm-livery-codes",
     title: "Best Anime & JDM Livery Codes for FR Legends",
