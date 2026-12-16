@@ -11,7 +11,7 @@ export default function FrLegendsCustomMapsNotWorkingPage() {
     <ArticlePage slug="fr-legends-custom-maps-not-working">
       <ProseImage
         src="/assets/images/fr-legends-drift-track-gameplay-scene.jpg"
-        alt="FR Legends custom track driving scene"
+        alt="FR Legends drift car driving on a track during a custom map session"
         width={1200}
         height={675}
         priority

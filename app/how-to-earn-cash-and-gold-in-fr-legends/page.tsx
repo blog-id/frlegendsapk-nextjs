@@ -11,7 +11,7 @@ export default function HowToEarnCashAndGoldInFrLegendsPage() {
     <ArticlePage slug="how-to-earn-cash-and-gold-in-fr-legends">
       <ProseImage
         src="/assets/images/fr-legends-in-game-car-shop-screen.jpg"
-        alt="FR Legends in-game car shop, where players can plan cash purchases"
+        alt="FR Legends in-game car shop screen showing available cars and purchase options"
         width={1200}
         height={675}
         priority

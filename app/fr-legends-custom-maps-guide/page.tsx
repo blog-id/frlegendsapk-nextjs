@@ -11,7 +11,7 @@ export default function FrLegendsCustomMapsGuidePage() {
     <ArticlePage slug="fr-legends-custom-maps-guide">
       <ProseImage
         src="/assets/images/fr-legends-touge-mountain-road-drift-track.jpg"
-        alt="A mountain-road course in FR Legends, illustrating the custom track experience"
+        alt="FR Legends drift car driving on a winding mountain touge road"
         width={1200}
         height={675}
         priority

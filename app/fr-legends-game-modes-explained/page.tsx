@@ -11,7 +11,7 @@ export default function FrLegendsGameModesExplainedPage() {
     <ArticlePage slug="fr-legends-game-modes-explained">
       <ProseImage
         src="/assets/images/fr-legends-drift-racing-track-gameplay.jpg"
-        alt="FR Legends drift car on a racing course"
+        alt="FR Legends drift car driving through a racing course"
         width={1200}
         height={675}
         priority

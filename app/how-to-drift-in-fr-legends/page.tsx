@@ -11,7 +11,7 @@ export default function HowToDriftInFrLegendsPage() {
     <ArticlePage slug="how-to-drift-in-fr-legends">
       <ProseImage
         src="/assets/images/fr-legends-drift-racing-track-gameplay.jpg"
-        alt="FR Legends car drifting through a racing circuit corner, a tuned car sliding through a corner on track"
+        alt="FR Legends drift car sliding through a corner on a racing circuit"
         width={1200}
         height={675}
         priority

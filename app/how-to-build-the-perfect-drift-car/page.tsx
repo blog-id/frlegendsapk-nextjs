@@ -126,7 +126,7 @@ export default function HowToBuildThePerfectDriftCarPage() {
 
       <ProseImage
         src="/assets/images/fr-legends-nissan-silvia-s15-drift-car.jpg"
-        alt="Nissan Silvia S15 rendered in the FR Legends garage"
+        alt="Nissan Silvia S15 displayed in the FR Legends garage"
         width={1200}
         height={675}
       />

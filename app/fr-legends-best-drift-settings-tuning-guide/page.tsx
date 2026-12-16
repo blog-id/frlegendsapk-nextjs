@@ -11,7 +11,7 @@ export default function FrLegendsBestDriftSettingsTuningGuidePage() {
     <ArticlePage slug="fr-legends-best-drift-settings-tuning-guide">
       <ProseImage
         src="/assets/images/fr-legends-drift-car-tuning-settings-screen.jpg"
-        alt="FR Legends tuning screen showing car performance and upgrade settings with drift setup options"
+        alt="FR Legends tuning screen showing drift car performance and setup options"
         width={1200}
         height={675}
         priority
