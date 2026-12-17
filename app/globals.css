@@ -210,6 +210,53 @@ img.logo-mark {
 .site-nav a.nav-cta { background: var(--color-accent); color: var(--color-white); }
 .site-nav a.nav-cta:hover { background: var(--color-accent-dark); color: var(--color-white); }
 
+.nav-dropdown { position: relative; }
+.nav-dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 11px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--color-text);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition);
+}
+.nav-dropdown-toggle:hover { color: var(--color-accent); background: rgba(214, 69, 38, 0.07); }
+.nav-dropdown-toggle[aria-current="page"] { color: var(--color-accent); }
+.nav-dropdown-caret {
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform var(--transition);
+}
+.nav-dropdown.open .nav-dropdown-caret { transform: translateY(1px) rotate(225deg); }
+.site-nav ul.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 2px;
+  min-width: 220px;
+  padding: 8px;
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.nav-dropdown.open .nav-dropdown-menu { display: flex; }
+.site-nav .nav-dropdown-menu a { padding: 9px 12px; }
+
 .nav-toggle {
   display: none;
   flex-direction: column;
@@ -619,6 +666,22 @@ tbody tr:hover td { background: rgba(214, 69, 38, 0.04); }
   .site-nav ul { flex-direction: column; align-items: stretch; gap: 4px; }
   .site-nav a { padding: 13px 14px; font-size: 16px; }
   .site-nav a.nav-cta { text-align: center; margin-top: 6px; }
+  .nav-dropdown-toggle {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 13px 14px;
+    font-size: 16px;
+    text-align: left;
+  }
+  .site-nav ul.nav-dropdown-menu {
+    position: static;
+    min-width: 0;
+    margin: 2px 0 6px 14px;
+    padding: 4px;
+    box-shadow: none;
+  }
+  .site-nav .nav-dropdown-menu a { padding: 11px 12px; }
   .hero-grid { gap: 20px; }
   .hero-media img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
   .grid-3 { grid-template-columns: repeat(2, 1fr); }

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { NAV_LINKS, SITE_NAME } from "@/lib/site";
+import { FOOTER_LEGAL, NAV_LINKS, SITE_NAME } from "@/lib/site";
 
 function isCurrentPath(href: string, pathname: string): boolean {
   if (href === "/") return pathname === "/";
@@ -13,7 +13,14 @@ function isCurrentPath(href: string, pathname: string): boolean {
 export default function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
-  const closeNav = () => setOpen(false);
+  const [legalOpen, setLegalOpen] = useState(false);
+  const closeNav = () => {
+    setOpen(false);
+    setLegalOpen(false);
+  };
+  const legalIsCurrent = FOOTER_LEGAL.some((link) => isCurrentPath(link.href, pathname));
+  const mainLinks = NAV_LINKS.filter((link) => !link.cta);
+  const ctaLinks = NAV_LINKS.filter((link) => link.cta);
 
   return (
     <header className="site-header">
@@ -29,11 +36,56 @@ export default function Header() {
           aria-label="Primary navigation"
         >
           <ul>
-            {NAV_LINKS.map((link) => (
+            {mainLinks.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className={link.cta ? "nav-cta" : undefined}
+                  aria-current={isCurrentPath(link.href, pathname) ? "page" : undefined}
+                  onClick={closeNav}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+            <li
+              className={legalOpen ? "nav-dropdown open" : "nav-dropdown"}
+              onMouseEnter={() => setLegalOpen(true)}
+              onMouseLeave={() => setLegalOpen(false)}
+            >
+              <button
+                className="nav-dropdown-toggle"
+                type="button"
+                aria-haspopup="true"
+                aria-expanded={legalOpen}
+                aria-controls="legal-menu"
+                aria-current={legalIsCurrent ? "page" : undefined}
+                onClick={() => setLegalOpen((value) => !value)}
+                onKeyDown={(event) => {
+                  if (event.key === "Escape") setLegalOpen(false);
+                }}
+              >
+                Legal
+                <span className="nav-dropdown-caret" aria-hidden="true" />
+              </button>
+              <ul className="nav-dropdown-menu" id="legal-menu" aria-label="Legal pages">
+                {FOOTER_LEGAL.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={link.href}
+                      aria-current={isCurrentPath(link.href, pathname) ? "page" : undefined}
+                      onClick={closeNav}
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </li>
+            {ctaLinks.map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className="nav-cta"
                   aria-current={isCurrentPath(link.href, pathname) ? "page" : undefined}
                   onClick={closeNav}
                 >
