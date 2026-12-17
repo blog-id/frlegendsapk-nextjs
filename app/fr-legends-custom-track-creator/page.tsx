@@ -10,8 +10,8 @@ export default function FrLegendsCustomTrackCreatorPage() {
   return (
     <ArticlePage slug="fr-legends-custom-track-creator">
       <ProseImage
-        src="/assets/images/fr-legends-touge-mountain-road-drift-track.jpg"
-        alt="FR Legends drift car on a winding mountain touge road, the kind of layout custom track creators build"
+        src="/assets/images/fr-legends-custom-track-creator-build-your-own-drift-map.jpg"
+        alt="FR Legends Custom Track Creator illustration of a winding custom drift map layout with a drift car"
         width={1200}
         height={675}
         priority
@@ -133,8 +133,8 @@ export default function FrLegendsCustomTrackCreatorPage() {
       </p>
 
       <ProseImage
-        src="/assets/images/fr-legends-drift-track-gameplay-scene.jpg"
-        alt="FR Legends drift car sliding through a corner on a track"
+        src="/assets/images/fr-legends-custom-track-creator-test-and-publish-your-map.jpg"
+        alt="FR Legends Custom Track Creator illustration of a drift car testing a custom map through checkpoint gates"
         width={1200}
         height={675}
         caption="A finished custom track has to drive well on a phone, not just look right in the editor."

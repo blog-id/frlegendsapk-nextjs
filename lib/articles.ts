@@ -23,7 +23,7 @@ export const ARTICLES: Record<string, Article> = {
     slug: "fr-legends-custom-track-creator",
     title: "FR Legends Custom Track Creator: How to Build, Test and Publish Your Own Map",
     description: "Learn how to use the FR Legends Custom Track Creator in Unity to build a track, test it in My Drafts, fix layout problems and publish it for review.",
-    image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-mountain-road-drift-track.jpg",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-custom-track-creator-build-your-own-drift-map.jpg",
     datePublished: "2026-12-17",
     dateModified: "2026-12-17",
     articleSection: "Custom Maps",
@@ -36,7 +36,7 @@ export const ARTICLES: Record<string, Article> = {
       description: "Learn how to use the FR Legends Custom Track Creator in Unity to build a track, test it in My Drafts, fix layout problems and publish it for review.",
       datePublished: "2026-12-17",
       dateModified: "2026-12-17",
-      image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-mountain-road-drift-track.jpg",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-custom-track-creator-build-your-own-drift-map.jpg",
       articleSection: "Custom Maps",
       author: { "@type": "Organization", name: "FR Legends Fan Guides" },
       publisher: {
