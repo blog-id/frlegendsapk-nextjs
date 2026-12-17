@@ -145,7 +145,11 @@ export default function FrLegendsCustomMapsGuidePage() {
 
       <h2>Want to create your own track?</h2>
       <p>
-        Building a custom map is a separate PC workflow. The public
+        Building a custom map is a separate PC workflow. Our{" "}
+        <Link href="/fr-legends-custom-track-creator/">
+          Custom Track Creator guide
+        </Link>{" "}
+        walks through building, testing and publishing your own map. The public
         <a href="https://github.com/iiley/FRLMapModCreator" target="_blank" rel="noopener noreferrer"> FR Legends Custom Track Creator project</a>
         documents a Unity 2022.3.x setup, upload and review process. It also
         specifies an asset-bundle size limit and requires creators to use
