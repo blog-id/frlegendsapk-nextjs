@@ -60,6 +60,7 @@ export function cleanUrl(href: string): string {
   return href;
 }
 export const BLOG_POST_SLUGS = [
+  "fr-legends-custom-track-creator",
   "fr-legends-custom-maps-guide",
   "fr-legends-custom-maps-not-working",
   "fr-legends-multiplayer-with-friends",

@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-custom-track-creator": {
+    slug: "fr-legends-custom-track-creator",
+    title: "FR Legends Custom Track Creator: How to Build, Test and Publish Your Own Map",
+    description: "Learn how to use the FR Legends Custom Track Creator in Unity to build a track, test it in My Drafts, fix layout problems and publish it for review.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-mountain-road-drift-track.jpg",
+    datePublished: "2026-12-17",
+    dateModified: "2026-12-17",
+    articleSection: "Custom Maps",
+    metaHtml: '<span class="tag">Custom Maps</span>\n          <span>Published December 17, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "FR Legends Custom Track Creator: How to Build, Test and Publish Your Own Map",
+      description: "Learn how to use the FR Legends Custom Track Creator in Unity to build a track, test it in My Drafts, fix layout problems and publish it for review.",
+      datePublished: "2026-12-17",
+      dateModified: "2026-12-17",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-mountain-road-drift-track.jpg",
+      articleSection: "Custom Maps",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-custom-track-creator/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "FR Legends Custom Track Creator: How to Build, Test and Publish Your Own Map", item: "https://frlegendmodapk.com/fr-legends-custom-track-creator/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-custom-maps-guide": {
     slug: "fr-legends-custom-maps-guide",
     title: "How to Find, Save and Play Custom Maps in FR Legends",
