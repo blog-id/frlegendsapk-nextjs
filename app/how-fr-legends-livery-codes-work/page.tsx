@@ -115,6 +115,15 @@ export default function HowFrLegendsLiveryCodesWorkPage() {
         gathers the community favorites ready to paste.
       </p>
 
+      <p>
+        If you would rather build a design yourself than paste someone
+        else&apos;s, our{" "}
+        <Link href="/fr-legends-livery-editor-tutorial/">
+          FR Legends livery editor tutorial
+        </Link>{" "}
+        walks through creating a custom livery from scratch, layer by layer.
+      </p>
+
       <h2>How to export and share your own livery</h2>
       <p>
         Sharing your own design is just as easy. Open the livery in the editor

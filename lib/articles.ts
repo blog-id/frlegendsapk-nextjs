@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-livery-editor-tutorial": {
+    slug: "fr-legends-livery-editor-tutorial",
+    title: "FR Legends Livery Editor Tutorial: Design a Custom Livery from Scratch",
+    description: "Learn the FR Legends livery editor step by step: plan a palette, set base paint, layer large shapes, mirror sides, design windows, save and export codes.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-livery-editor-tutorial-design-custom-livery-from-scratch.jpg",
+    datePublished: "2026-12-18",
+    dateModified: "2026-12-18",
+    articleSection: "Livery",
+    metaHtml: '<span class="tag">Livery</span>\n          <span>Published December 18, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "FR Legends Livery Editor Tutorial: Design a Custom Livery from Scratch",
+      description: "Learn the FR Legends livery editor step by step: plan a palette, set base paint, layer large shapes, mirror sides, design windows, save and export codes.",
+      datePublished: "2026-12-18",
+      dateModified: "2026-12-18",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-livery-editor-tutorial-design-custom-livery-from-scratch.jpg",
+      articleSection: "Livery",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-livery-editor-tutorial/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "FR Legends Livery Editor Tutorial: Design a Custom Livery from Scratch", item: "https://frlegendmodapk.com/fr-legends-livery-editor-tutorial/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-custom-track-creator": {
     slug: "fr-legends-custom-track-creator",
     title: "FR Legends Custom Track Creator: How to Build, Test and Publish Your Own Map",
