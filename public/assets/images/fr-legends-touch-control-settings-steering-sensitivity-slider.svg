@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="FR Legends steering sensitivity slider diagram">
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="600" y="105" text-anchor="middle" font-size="46" font-weight="bold" fill="#ffffff">Steering Sensitivity</text>
+    <text x="600" y="150" text-anchor="middle" font-size="27" fill="#cbd5e1">Start calm. Raise in small steps.</text>
+    <rect x="150" y="300" width="900" height="34" rx="17" fill="#334155"/>
+    <rect x="150" y="300" width="360" height="34" rx="17" fill="#22c55e"/>
+    <circle cx="510" cy="317" r="46" fill="#f8fafc" stroke="#0ea5e9" stroke-width="10"/>
+    <text x="210" y="390" font-size="30" font-weight="bold" fill="#86efac">LOW</text>
+    <text x="210" y="430" font-size="24" fill="#cbd5e1">calm, forgiving</text>
+    <text x="510" y="390" text-anchor="middle" font-size="30" font-weight="bold" fill="#7dd3fc">START HERE</text>
+    <text x="510" y="430" text-anchor="middle" font-size="24" fill="#cbd5e1">low to medium</text>
+    <text x="990" y="390" text-anchor="end" font-size="30" font-weight="bold" fill="#fca5a5">HIGH</text>
+    <text x="990" y="430" text-anchor="end" font-size="24" fill="#cbd5e1">fast, twitchy</text>
+    <path d="M250 555 C420 500 520 545 650 500 C790 452 880 500 980 455" fill="none" stroke="#f97316" stroke-width="12" stroke-linecap="round"/>
+    <path d="M250 590 C430 545 560 585 720 540 C840 508 920 535 980 505" fill="none" stroke="#38bdf8" stroke-width="8" stroke-dasharray="26 20" stroke-linecap="round"/>
+    <text x="600" y="640" text-anchor="middle" font-size="25" fill="#e2e8f0">Test the same corner after every small change</text>
+  </g>
+</svg>

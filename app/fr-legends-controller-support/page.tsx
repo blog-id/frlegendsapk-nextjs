@@ -135,7 +135,11 @@ export default function FrLegendsControllerSupportPage() {
         consistency. For technique, our{" "}
         <Link href="/how-to-drift-in-fr-legends/">how to drift guide</Link>{" "}
         covers entry, transition, and exit in detail, and it applies equally to
-        both input methods.
+        both input methods. If you stay on touch, our{" "}
+        <Link href="/fr-legends-touch-control-settings/">
+          best touch control settings guide
+        </Link>{" "}
+        covers steering layout, sensitivity and pedal sizing.
       </p>
 
       <h2>Common Controller Problems and Fixes</h2>

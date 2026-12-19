@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-touch-control-settings": {
+    slug: "fr-legends-touch-control-settings",
+    title: "Best Touch Control Settings for FR Legends: Steering Layout and Sensitivity",
+    description: "Set up the best FR Legends touch control settings: choose buttons, slider or tilt steering, tune sensitivity in small steps and size the pedals for clean drifts.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-touch-control-settings-steering-layout-and-pedals.svg",
+    datePublished: "2026-12-19",
+    dateModified: "2026-12-19",
+    articleSection: "Controls",
+    metaHtml: '<span class="tag">Controls</span>\n          <span>Published December 19, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "Best Touch Control Settings for FR Legends: Steering Layout and Sensitivity",
+      description: "Set up the best FR Legends touch control settings: choose buttons, slider or tilt steering, tune sensitivity in small steps and size the pedals for clean drifts.",
+      datePublished: "2026-12-19",
+      dateModified: "2026-12-19",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-touch-control-settings-steering-layout-and-pedals.svg",
+      articleSection: "Controls",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-touch-control-settings/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "Best Touch Control Settings for FR Legends: Steering Layout and Sensitivity", item: "https://frlegendmodapk.com/fr-legends-touch-control-settings/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-livery-editor-tutorial": {
     slug: "fr-legends-livery-editor-tutorial",
     title: "FR Legends Livery Editor Tutorial: Design a Custom Livery from Scratch",
