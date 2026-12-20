@@ -94,7 +94,12 @@ export default function HowToBuildThePerfectDriftCarPage() {
         </li>
       </ol>
       <p>
-        For exact slider values at every upgrade stage, follow the numbers in
+        Before spending on a different engine, compare power, weight, rev
+        limit and total build cost in our{" "}
+        <Link href="/fr-legends-engine-swaps-explained/">
+          FR Legends engine swaps guide
+        </Link>
+        . For exact slider values at every upgrade stage, follow the numbers in
         our{" "}
         <Link href="/fr-legends-best-drift-settings-tuning-guide/">
           FR Legends drift settings and tuning guide

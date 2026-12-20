@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-engine-swaps-explained": {
+    slug: "fr-legends-engine-swaps-explained",
+    title: "FR Legends Engine Swaps Explained: Choosing the Right Engine for Your Build",
+    description: "FR Legends engine swaps explained: J, S20B, S20R and R25 compared by power, weight, rev limit, cost and car compatibility, plus how to choose for your build.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-engine-swaps-explained-choosing-the-right-engine.svg",
+    datePublished: "2026-12-20",
+    dateModified: "2026-12-20",
+    articleSection: "Tuning",
+    metaHtml: '<span class="tag">Tuning</span>\n          <span>Published December 20, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "FR Legends Engine Swaps Explained: Choosing the Right Engine for Your Build",
+      description: "FR Legends engine swaps explained: J, S20B, S20R and R25 compared by power, weight, rev limit, cost and car compatibility, plus how to choose for your build.",
+      datePublished: "2026-12-20",
+      dateModified: "2026-12-20",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-engine-swaps-explained-choosing-the-right-engine.svg",
+      articleSection: "Tuning",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-engine-swaps-explained/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "FR Legends Engine Swaps Explained: Choosing the Right Engine for Your Build", item: "https://frlegendmodapk.com/fr-legends-engine-swaps-explained/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-touch-control-settings": {
     slug: "fr-legends-touch-control-settings",
     title: "Best Touch Control Settings for FR Legends: Steering Layout and Sensitivity",
