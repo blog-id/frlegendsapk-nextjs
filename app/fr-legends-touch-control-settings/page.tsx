@@ -343,6 +343,15 @@ export default function FrLegendsTouchControlSettingsPage() {
         wrong-pedal hits and calmer transitions mean the setup is genuinely
         better. Chase that, and the scores follow.
       </p>
+      <p>
+        If the picture itself stutters while you test, fix that first: a
+        choppy frame rate makes every control setting feel late. Our guide
+        on{" "}
+        <Link href="/fr-legends-improve-fps-reduce-lag/">
+          how to improve FPS and reduce lag in FR Legends
+        </Link>{" "}
+        works through graphics load, heat and background apps in order.
+      </p>
 
       <h2>Frequently asked questions</h2>
       <h3>What are the best touch control settings for FR Legends?</h3>

@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-improve-fps-reduce-lag": {
+    slug: "fr-legends-improve-fps-reduce-lag",
+    title: "How to Improve FPS and Reduce Lag in FR Legends",
+    description: "Improve FPS and reduce lag in FR Legends: lower graphics load step by step, close background apps, beat heat throttling, free storage and fix multiplayer lag.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-improve-fps-reduce-lag-graphics-settings-checklist.svg",
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    articleSection: "Performance",
+    metaHtml: '<span class="tag">Performance</span>\n          <span>Published December 21, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "How to Improve FPS and Reduce Lag in FR Legends",
+      description: "Improve FPS and reduce lag in FR Legends: lower graphics load step by step, close background apps, beat heat throttling, free storage and fix multiplayer lag.",
+      datePublished: "2026-12-21",
+      dateModified: "2026-12-21",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-improve-fps-reduce-lag-graphics-settings-checklist.svg",
+      articleSection: "Performance",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-improve-fps-reduce-lag/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "How to Improve FPS and Reduce Lag in FR Legends", item: "https://frlegendmodapk.com/fr-legends-improve-fps-reduce-lag/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-engine-swaps-explained": {
     slug: "fr-legends-engine-swaps-explained",
     title: "FR Legends Engine Swaps Explained: Choosing the Right Engine for Your Build",
