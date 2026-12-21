@@ -17,7 +17,7 @@ export default function FrLegendsImproveFpsReduceLagPage() {
         priority
       />
       <p className="lede">
-        If FR Legends stutters mid-drift, the fix is rarely one magic
+        If FR Legends stutters mid-drift, the fix is rarely a single magic
         setting. Low FPS and lag usually come from a short list of causes:
         graphics settings your phone cannot hold, too much running in the
         background, a hot phone slowing itself down, nearly full storage,
