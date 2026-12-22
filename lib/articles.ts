@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-gymkhana-guide": {
+    slug: "fr-legends-gymkhana-guide",
+    title: "FR Legends Gymkhana Guide: How to Complete Challenges and Improve Scores",
+    description: "FR Legends Gymkhana guide: complete timed circle and donut challenges, stop your combo breaking, link targets cleanly and improve scores run by run.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-gymkhana-guide-donut-and-circle-targets.svg",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    articleSection: "Game Modes",
+    metaHtml: '<span class="tag">Game Modes</span>\n          <span>Published December 22, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "FR Legends Gymkhana Guide: How to Complete Challenges and Improve Scores",
+      description: "FR Legends Gymkhana guide: complete timed circle and donut challenges, stop your combo breaking, link targets cleanly and improve scores run by run.",
+      datePublished: "2026-12-22",
+      dateModified: "2026-12-22",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-gymkhana-guide-donut-and-circle-targets.svg",
+      articleSection: "Game Modes",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-gymkhana-guide/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "FR Legends Gymkhana Guide: How to Complete Challenges and Improve Scores", item: "https://frlegendmodapk.com/fr-legends-gymkhana-guide/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-improve-fps-reduce-lag": {
     slug: "fr-legends-improve-fps-reduce-lag",
     title: "How to Improve FPS and Reduce Lag in FR Legends",

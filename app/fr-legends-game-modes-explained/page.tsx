@@ -134,7 +134,12 @@ export default function FrLegendsGameModesExplainedPage() {
         Learn the order of the marked areas first. If you miss a target or
         leave the intended path, the run can lose momentum or its scoring
         sequence. Practice the route slowly before trying to complete it
-        quickly.
+        quickly. For the full breakdown, read our{" "}
+        <Link href="/fr-legends-gymkhana-guide/">
+          FR Legends Gymkhana guide
+        </Link>{" "}
+        on completing circle and donut challenges and keeping the combo
+        alive.
       </p>
 
       <h2>7. Multiplayer: drive with other players online</h2>
