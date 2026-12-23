@@ -120,7 +120,12 @@ export default function FrLegendsGameModesExplainedPage() {
         Look well ahead on the road, brake before a tight corner and avoid
         entering faster than your tires and steering can manage. Smooth
         corner exits are more valuable than a dramatic slide that costs
-        time.
+        time. Our{" "}
+        <Link href="/fr-legends-touge-attack-guide/">
+          Touge Attack guide to beating time targets
+        </Link>{" "}
+        covers braking points, hairpin exits and a section practice
+        routine in detail.
       </p>
 
       <h2>6. Gymkhana: precision under a time limit</h2>

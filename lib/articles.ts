@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-touge-attack-guide": {
+    slug: "fr-legends-touge-attack-guide",
+    title: "FR Legends Touge Attack Guide: How to Beat Time Targets",
+    description: "FR Legends Touge Attack guide: beat mountain-road time targets with grip driving, fixed braking points, clean hairpin exits and a section practice routine.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-attack-guide-beat-the-time-targets.svg",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    articleSection: "Game Modes",
+    metaHtml: '<span class="tag">Game Modes</span>\n          <span>Published December 23, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "FR Legends Touge Attack Guide: How to Beat Time Targets",
+      description: "FR Legends Touge Attack guide: beat mountain-road time targets with grip driving, fixed braking points, clean hairpin exits and a section practice routine.",
+      datePublished: "2026-12-23",
+      dateModified: "2026-12-23",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-touge-attack-guide-beat-the-time-targets.svg",
+      articleSection: "Game Modes",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-touge-attack-guide/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "FR Legends Touge Attack Guide: How to Beat Time Targets", item: "https://frlegendmodapk.com/fr-legends-touge-attack-guide/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-gymkhana-guide": {
     slug: "fr-legends-gymkhana-guide",
     title: "FR Legends Gymkhana Guide: How to Complete Challenges and Improve Scores",
