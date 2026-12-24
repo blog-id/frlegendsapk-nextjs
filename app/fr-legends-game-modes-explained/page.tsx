@@ -202,6 +202,13 @@ export default function FrLegendsGameModesExplainedPage() {
       <p>No. Custom Tracks are community-created courses that you browse and collect separately from the built-in track list.</p>
 
       <p>
+        Whichever mode you choose, learn{" "}
+        <Link href="/fr-legends-replays-save-watch-share/">
+          how to save, watch and share replays in FR Legends
+        </Link>{" "}
+        so every session gives you a run to review and a clip to share.
+      </p>
+      <p>
         For your next step, browse the
         <Link href="/blog/"> full FR Legends guide library</Link>, including
         drifting, tuning, cars and tracks.

@@ -60,6 +60,7 @@ export function cleanUrl(href: string): string {
   return href;
 }
 export const BLOG_POST_SLUGS = [
+  "fr-legends-replays-save-watch-share",
   "fr-legends-touge-attack-guide",
   "fr-legends-gymkhana-guide",
   "fr-legends-improve-fps-reduce-lag",

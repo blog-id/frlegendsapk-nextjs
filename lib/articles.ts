@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-replays-save-watch-share": {
+    slug: "fr-legends-replays-save-watch-share",
+    title: "How to Save, Watch and Share Replays in FR Legends",
+    description: "How to save, watch and share replays in FR Legends: turn on replay saving, use chase, trackside and drone cameras, and record clean clips to share.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-replays-save-watch-share-replay-playback-cameras.svg",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    articleSection: "Guides",
+    metaHtml: '<span class="tag">Guides</span>\n          <span>Published December 24, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "How to Save, Watch and Share Replays in FR Legends",
+      description: "How to save, watch and share replays in FR Legends: turn on replay saving, use chase, trackside and drone cameras, and record clean clips to share.",
+      datePublished: "2026-12-24",
+      dateModified: "2026-12-24",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-replays-save-watch-share-replay-playback-cameras.svg",
+      articleSection: "Guides",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-replays-save-watch-share/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "How to Save, Watch and Share Replays in FR Legends", item: "https://frlegendmodapk.com/fr-legends-replays-save-watch-share/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-touge-attack-guide": {
     slug: "fr-legends-touge-attack-guide",
     title: "FR Legends Touge Attack Guide: How to Beat Time Targets",
