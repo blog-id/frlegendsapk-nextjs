@@ -166,8 +166,8 @@ export default function FrLegendsModApkOldVersionsPage() {
             </table>
           </div>
           <p>
-            Full release notes for recent versions live in our{" "}
-            <Link href="/fr-legends-new-cars-update-log/">Update Log</Link>.
+            For the cars currently in the game, see our{" "}
+            <Link href="/fr-legends-cars-list/">FR Legends cars list</Link>.
           </p>
         </div>
       </section>

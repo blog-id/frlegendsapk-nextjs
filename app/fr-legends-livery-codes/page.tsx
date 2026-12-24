@@ -45,8 +45,8 @@ export default function FrLegendsLiveryCodesPage() {
               and how to apply them.
             </p>
             <ProseImage
-              src="/assets/images/fr-legends-livery-editor-custom-designs.jpg"
-              alt="FR Legends livery editor screenshot with a custom JDM-style design applied"
+              src="/assets/images/fr-legends-livery-codes-custom-jdm-livery-design.svg"
+              alt="Illustration of an FR Legends livery code applying a custom JDM-style design to a drift car"
               width={1200}
               height={675}
             />

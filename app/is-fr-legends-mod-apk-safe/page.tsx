@@ -354,8 +354,8 @@ export default function IsFrLegendsModApkSafePage() {
         why we publish our release process and keep old versions online. If you
         want to explore more, the <Link href="/blog/">rest of the blog</Link>{" "}
         has a guide on{" "}
-        <Link href="/how-to-get-free-coins-in-fr-legends/">
-          earning free coins the legit way
+        <Link href="/how-to-earn-cash-and-gold-in-fr-legends/">
+          earning Cash and Gold the legit way
         </Link>
         , plus coverage of the{" "}
         <Link href="/fr-legends-2-mod-apk/">FR Legends 2 mod</Link>. Our{" "}

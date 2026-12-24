@@ -321,7 +321,7 @@ export default function FrLegendsCarTierListPage() {
       <h3>Do the rankings change between versions?</h3>
       <p>
         Yes. Every update can shift the physics or rebalance cars. Check the{" "}
-        <Link href="/fr-legends-new-cars-update-log/">update log</Link> after
+        <Link href="/fr-legends-cars-list/">full cars list</Link> after
         every new release if this list feels outdated.
       </p>
       </ArticlePage>

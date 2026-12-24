@@ -315,7 +315,7 @@ export default function BestBeginnerCarInFrLegendsPage() {
       <p>
         Very little, the Miata is among the cheapest cars in the game. A few
         well-run events cover it, and our{" "}
-        <Link href="/how-to-get-free-coins-in-fr-legends/">free coins guide</Link>{" "}
+        <Link href="/how-to-earn-cash-and-gold-in-fr-legends/">guide to earning Cash and Gold</Link>{" "}
         speeds things up.
       </p>
 

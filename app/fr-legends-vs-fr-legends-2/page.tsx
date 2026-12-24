@@ -125,9 +125,9 @@ export default function FrLegendsVsFrLegends2Page() {
       </p>
       <p>
         If you want to know which cars are actually worth buying, check the{" "}
-        <Link href="/fr-legends-car-tier-list/">car tier list</Link>. New
-        arrivals in both games are tracked in the{" "}
-        <Link href="/fr-legends-new-cars-update-log/">new cars update log</Link>
+        <Link href="/fr-legends-car-tier-list/">car tier list</Link>. The cars
+        currently in the game are covered in our{" "}
+        <Link href="/fr-legends-cars-list/">FR Legends cars list</Link>
         .
       </p>
       <ul>
