@@ -366,6 +366,17 @@ export default function FrLegendsReplaysSaveWatchSharePage() {
         next run.
       </p>
 
+      <p>
+        Changing phones soon? Your garage and progress move through
+        your linked account, not through a save file you copy by
+        hand. Follow our guide on{" "}
+        <Link href="/fr-legends-transfer-save-data-new-phone/">
+          how to transfer FR Legends save data to a new phone
+        </Link>{" "}
+        and verify everything on the new device before wiping the
+        old one.
+      </p>
+
       <p className="source-note">
         References:{" "}
         <a href="https://play.google.com/store/apps/details?id=com.fengiiley.frlegends" target="_blank" rel="noopener noreferrer">

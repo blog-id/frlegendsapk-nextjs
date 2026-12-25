@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-transfer-save-data-new-phone": {
+    slug: "fr-legends-transfer-save-data-new-phone",
+    title: "How to Transfer FR Legends Save Data to a New Phone",
+    description: "How to transfer FR Legends save data to a new phone: link your account first, log in on the new device, and verify your garage before wiping the old phone.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-transfer-save-data-new-phone-link-account-and-login.svg",
+    datePublished: "2026-12-25",
+    dateModified: "2026-12-25",
+    articleSection: "Guides",
+    metaHtml: '<span class="tag">Guides</span>\n          <span>Published December 25, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "How to Transfer FR Legends Save Data to a New Phone",
+      description: "How to transfer FR Legends save data to a new phone: link your account first, log in on the new device, and verify your garage before wiping the old phone.",
+      datePublished: "2026-12-25",
+      dateModified: "2026-12-25",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-transfer-save-data-new-phone-link-account-and-login.svg",
+      articleSection: "Guides",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-transfer-save-data-new-phone/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "How to Transfer FR Legends Save Data to a New Phone", item: "https://frlegendmodapk.com/fr-legends-transfer-save-data-new-phone/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-replays-save-watch-share": {
     slug: "fr-legends-replays-save-watch-share",
     title: "How to Save, Watch and Share Replays in FR Legends",
