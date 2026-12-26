@@ -19,6 +19,47 @@ export type Article = {
 };
 
 export const ARTICLES: Record<string, Article> = {
+  "fr-legends-crashing-black-screen-fix": {
+    slug: "fr-legends-crashing-black-screen-fix",
+    title: "FR Legends Crashing or Black Screen? Fixes That Protect Your Save",
+    description: "FR Legends crashing or stuck on a black screen? Work through restart, update, storage and clear-cache fixes in a safe order that protects your save.",
+    image: "https://frlegendmodapk.com/assets/images/fr-legends-crashing-black-screen-fix-safe-fix-order.svg",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    articleSection: "Troubleshooting",
+    metaHtml: '<span class="tag">Troubleshooting</span>\n          <span>Published December 26, 2026</span>',
+    accordionItems: [],
+    articleJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      headline: "FR Legends Crashing or Black Screen? Fixes That Protect Your Save",
+      description: "FR Legends crashing or stuck on a black screen? Work through restart, update, storage and clear-cache fixes in a safe order that protects your save.",
+      datePublished: "2026-12-26",
+      dateModified: "2026-12-26",
+      image: "https://frlegendmodapk.com/assets/images/fr-legends-crashing-black-screen-fix-safe-fix-order.svg",
+      articleSection: "Troubleshooting",
+      author: { "@type": "Organization", name: "FR Legends Fan Guides" },
+      publisher: {
+        "@type": "Organization",
+        name: "FR Legends Fan Guides",
+        logo: { "@type": "ImageObject", url: "https://frlegendmodapk.com/assets/icons/fr-legends-logo.png" }
+      },
+      mainEntityOfPage: "https://frlegendmodapk.com/fr-legends-crashing-black-screen-fix/"
+    },
+    breadcrumbJsonLd: {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://frlegendmodapk.com/" },
+        { "@type": "ListItem", position: 2, name: "Guides", item: "https://frlegendmodapk.com/blog/" },
+        { "@type": "ListItem", position: 3, name: "FR Legends Crashing or Black Screen? Fixes That Protect Your Save", item: "https://frlegendmodapk.com/fr-legends-crashing-black-screen-fix/" }
+      ]
+    },
+    faqJsonLd: null,
+    softwareJsonLd: null,
+    howToJsonLd: null,
+    faqItems: [],
+  },
   "fr-legends-transfer-save-data-new-phone": {
     slug: "fr-legends-transfer-save-data-new-phone",
     title: "How to Transfer FR Legends Save Data to a New Phone",

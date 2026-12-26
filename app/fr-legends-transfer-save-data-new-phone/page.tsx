@@ -354,6 +354,15 @@ export default function FrLegendsTransferSaveDataNewPhonePage() {
         covers keeping clips as real video files.
       </p>
       <p>
+        If the game ever starts crashing or showing a black screen,
+        work through our{" "}
+        <Link href="/fr-legends-crashing-black-screen-fix/">
+          FR Legends crashing and black screen fixes
+        </Link>{" "}
+        in their safe order before deleting anything, so a fix never
+        costs you the garage you just moved.
+      </p>
+      <p>
         Finally, only now reset or pass on the old phone. If you are
         keeping it as a spare, remember that playing on both devices
         under one account means the latest synced progress is the one
